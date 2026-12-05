@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Finance manager</h1>
+
+        <div class="total">
+            <h2>Total expense sum</h2>
+            <p id="totalAmount">0.00 грн</p>
+        </div>
+       
+        <div class="content">
+
+            <form id="financeForm">
+                <h2>Add an expense</h2>
+
+                <label for="title">Expense name</label>
+                <input type="text" id="title" placeholder="Enter expense name" required>
+
+                <label for="amount">Amount</label>
+                <input type="text" id="amount" placeholder="Enter amount" required>
+
+                <label for="category">Category</label>
+                <select id="category" required>
+                    <option value="">Select a category</option>
+                </select>
+
+                <label for="date">Date</label>
+                <input type="date" id="date" required>
+
+                <button type="submit">Add expense</button>
+            </form>
+
+            <div class="expenses">
+                <h2>Expense List</h2>
+
+                <label for="filter">Filter by category</label>
+
+                <select id="filter">
+                    <option value="All">All categories</option>
+                </select>
+
+                <div id="expenseList"></div>
+            </div>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
